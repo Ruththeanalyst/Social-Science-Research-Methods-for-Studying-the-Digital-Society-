@@ -6,7 +6,9 @@ This course provided methods and techniques to conduct social science research i
 
 ## Project Summary
 This project was completed as part of the MSc course Social Science Research Methods for Studying the Digital Society at Uppsala University.  
-It involved designing research questions, collecting data, and analyzing digital society phenomena.
+It was a **group project**, where I contributed to data analysis, visualizations.  
+The project involved designing research questions, collecting data, and analyzing digital society phenomena.
+
 
 ## Tools and Methods
 - Surveys and interviews  
@@ -20,3 +22,8 @@ It involved designing research questions, collecting data, and analyzing digital
 
 ## Personal Reflection
 The course strengthened my research skills and understanding of how social science principles can guide digital innovation and analysis.
+
+## Poster & Figures
+- Poster summarizing the project and findings: `Poster.pdf`
+- Figures illustrating data analysis: `Figure1.png`, `Figure2.png`
+
